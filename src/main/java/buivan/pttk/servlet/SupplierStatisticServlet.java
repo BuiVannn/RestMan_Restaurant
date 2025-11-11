@@ -153,7 +153,7 @@ public class SupplierStatisticServlet extends HttpServlet {
             request.setAttribute("errorMessage", errorMessage);
 
             // Forward đến JSP
-            RequestDispatcher dispatcher = request.getRequestDispatcher("/ViewSupplierStatistic.jsp");
+            RequestDispatcher dispatcher = request.getRequestDispatcher("/view/manager/ViewSupplierStatistic.jsp");
             dispatcher.forward(request, response);
 
         } catch (ParseException e) {

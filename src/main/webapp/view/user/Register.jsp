@@ -315,7 +315,7 @@
 
         <!-- Footer -->
         <div class="register-footer">
-            Đã có tài khoản? <a href="${pageContext.request.contextPath}/Login.jsp">Đăng nhập ngay</a>
+            Đã có tài khoản? <a href="${pageContext.request.contextPath}/view/user/Login.jsp">Đăng nhập ngay</a>
         </div>
     </div>
 

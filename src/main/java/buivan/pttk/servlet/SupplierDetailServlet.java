@@ -152,7 +152,7 @@ public class SupplierDetailServlet extends HttpServlet {
             request.setAttribute("endDateDisplay", endDateDisplay);     // dd/MM/yyyy
 
             // Forward đến JSP
-            RequestDispatcher dispatcher = request.getRequestDispatcher("/ViewDetailSupplier.jsp");
+            RequestDispatcher dispatcher = request.getRequestDispatcher("/view/manager/ViewDetailSupplier.jsp");
             dispatcher.forward(request, response);
 
         } catch (ParseException e) {

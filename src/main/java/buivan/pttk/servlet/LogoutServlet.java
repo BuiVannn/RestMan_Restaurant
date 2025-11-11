@@ -44,7 +44,7 @@ public class LogoutServlet extends HttpServlet {
         System.out.println("━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━");
 
         // Redirect về trang login
-        response.sendRedirect(request.getContextPath() + "/Login.jsp");
+        response.sendRedirect(request.getContextPath() + "/view/user/Login.jsp");
     }
 
     @Override

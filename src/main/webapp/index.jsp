@@ -168,7 +168,7 @@
 
         <div class="role-cards">
             <!-- Card cho khách hàng -->
-            <a href="<%= request.getContextPath() %>/Login.jsp?role=customer" class="role-card">
+            <a href="<%= request.getContextPath() %>/view/user/Login.jsp?role=customer" class="role-card">
                 <div class="role-icon">👤</div>
                 <div class="role-title">Khách Hàng</div>
                 <div class="role-desc">
@@ -177,7 +177,7 @@
             </a>
 
             <!-- Card cho quản lý -->
-            <a href="<%= request.getContextPath() %>/Login.jsp?role=manager" class="role-card">
+            <a href="<%= request.getContextPath() %>/view/user/Login.jsp?role=manager" class="role-card">
                 <div class="role-icon">👨‍💼</div>
                 <div class="role-title">Quản Lý</div>
                 <div class="role-desc">

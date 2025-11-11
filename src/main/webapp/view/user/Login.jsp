@@ -247,7 +247,7 @@
 
         <div class="footer-links">
             <% if (!"manager".equals(role)) { %>
-                Chưa có tài khoản? <a href="<%= request.getContextPath() %>/Register.jsp">Đăng ký ngay</a>
+                Chưa có tài khoản? <a href="<%= request.getContextPath() %>/view/user/Register.jsp">Đăng ký ngay</a>
             <% } %>
         </div>
     </div>

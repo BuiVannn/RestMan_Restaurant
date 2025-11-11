@@ -86,7 +86,7 @@ public class DishServlet extends HttpServlet {
             }
 
             request.setAttribute("dish", dish);
-            RequestDispatcher dispatcher = request.getRequestDispatcher("/ViewDetailDish.jsp");
+            RequestDispatcher dispatcher = request.getRequestDispatcher("/view/customer/ViewDetailDish.jsp");
             dispatcher.forward(request, response);
 
             System.out.println("✅ Hiển thị chi tiết món: " + dish.getName());
@@ -142,7 +142,7 @@ public class DishServlet extends HttpServlet {
         request.setAttribute("pageSize", PAGE_SIZE);
         request.setAttribute("totalRecords", totalRecords);
 
-        RequestDispatcher dispatcher = request.getRequestDispatcher("/ViewSearchDishes.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/view/customer/ViewSearchDishes.jsp");
         dispatcher.forward(request, response);
     }
 
@@ -195,7 +195,7 @@ public class DishServlet extends HttpServlet {
         request.setAttribute("pageSize", PAGE_SIZE);
         request.setAttribute("totalRecords", totalRecords);
 
-        RequestDispatcher dispatcher = request.getRequestDispatcher("/ViewSearchDishes.jsp");
+        RequestDispatcher dispatcher = request.getRequestDispatcher("/view/customer/ViewSearchDishes.jsp");
         dispatcher.forward(request, response);
     }
 }

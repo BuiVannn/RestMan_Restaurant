@@ -133,9 +133,9 @@ public class LoginServlet extends HttpServlet {
         String normalizedRole = role.toLowerCase();
 
         if ("manager".equals(normalizedRole)) {
-            response.sendRedirect(contextPath + "/ViewMainManager.jsp");
+            response.sendRedirect(contextPath + "/view/manager/ViewMainManager.jsp");
         } else if ("customer".equals(normalizedRole)) {
-            response.sendRedirect(contextPath + "/ViewMainCustomer.jsp");
+            response.sendRedirect(contextPath + "/view/customer/ViewMainCustomer.jsp");
         } else {
             response.sendRedirect(contextPath + "/dashboard.jsp");
         }
@@ -150,7 +150,7 @@ public class LoginServlet extends HttpServlet {
 
         request.setAttribute("errorMessage", errorMessage);
 
-        String loginPage = "/Login.jsp";
+        String loginPage = "/view/user/Login.jsp";
         if (role != null && !role.isEmpty()) {
             loginPage += "?role=" + role;
         }
@@ -170,7 +170,7 @@ public class LoginServlet extends HttpServlet {
             return;
         }
 
-        response.sendRedirect(request.getContextPath() + "/Login.jsp");
+        response.sendRedirect(request.getContextPath() + "/view/user/Login.jsp");
     }
 
     @Override

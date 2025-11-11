@@ -336,7 +336,7 @@
     <div class="container">
         <div class="header">
             <h1>🍽️ Danh Sách Món Ăn</h1>
-            <a href="<%= request.getContextPath() %>/ViewMainCustomer.jsp" class="back-link">
+            <a href="<%= request.getContextPath() %>/view/customer/ViewMainCustomer.jsp" class="back-link">
                 ← Quay lại
             </a>
         </div>

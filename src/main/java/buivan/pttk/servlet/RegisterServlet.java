@@ -32,7 +32,7 @@ public class RegisterServlet extends HttpServlet {
         // Kiểm tra username đã tồn tại
         if (userDAO.isUsernameExists(username)) {
             request.setAttribute("errorMessage", "Tên đăng nhập đã tồn tại!");
-            request.getRequestDispatcher("/Register.jsp").forward(request, response);
+            request.getRequestDispatcher("/view/user/Register.jsp").forward(request, response);
             return;
         }
 
@@ -47,10 +47,10 @@ public class RegisterServlet extends HttpServlet {
 
         // Đăng ký
         if (userDAO.registerCustomer(newUser)) {
-            response.sendRedirect(request.getContextPath() + "/Login.jsp?success=registered");
+            response.sendRedirect(request.getContextPath() + "/view/user/Login.jsp?success=registered");
         } else {
             request.setAttribute("errorMessage", "Đăng ký thất bại. Vui lòng thử lại!");
-            request.getRequestDispatcher("/Register.jsp").forward(request, response);
+            request.getRequestDispatcher("/view/user/Register.jsp").forward(request, response);
         }
     }
 }

@@ -57,7 +57,7 @@ public class InvoiceEntryServlet extends HttpServlet {
             request.setAttribute("itemCount", items != null ? items.size() : 0);
 
             // Forward đến JSP
-            RequestDispatcher dispatcher = request.getRequestDispatcher("/ViewInvoiceEntry.jsp");
+            RequestDispatcher dispatcher = request.getRequestDispatcher("/view/manager/ViewInvoiceEntry.jsp");
             dispatcher.forward(request, response);
 
         } catch (NumberFormatException e) {

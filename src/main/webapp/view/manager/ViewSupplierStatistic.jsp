@@ -372,7 +372,7 @@
                 <h1>📈 Thống Kê Nhà Cung Cấp</h1>
                 <p class="subtitle">Theo dõi số lượng hàng nhập từ các nhà cung cấp</p>
             </div>
-            <a href="${pageContext.request.contextPath}/ViewMainManager.jsp" class="back-link">
+            <a href="${pageContext.request.contextPath}/view/manager/ViewMainManager.jsp" class="back-link">
                 <span>←</span>
                 <span>Quay lại</span>
             </a>

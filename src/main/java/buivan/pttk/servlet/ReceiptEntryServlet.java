@@ -112,7 +112,7 @@ public class ReceiptEntryServlet extends HttpServlet {
             request.setAttribute("totalRecords", totalRecords);
 
             // Forward đến JSP
-            RequestDispatcher dispatcher = request.getRequestDispatcher("/ViewDetailEntry.jsp");
+            RequestDispatcher dispatcher = request.getRequestDispatcher("/view/manager/ViewDetailEntry.jsp");
             dispatcher.forward(request, response);
 
         } catch (NumberFormatException e) {
